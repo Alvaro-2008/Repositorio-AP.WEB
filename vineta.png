@@ -1,0 +1,72 @@
+@charset "UTF-8";
+/* ==========================================================
+   estilos2.css  ->  secundaria.html  (menú HORIZONTAL)
+   ========================================================== */
+
+/* ---------- Cuerpo de la página ---------- */
+body {
+    background-color: #f7f8c2;              /* fondo amarillo claro */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Título ---------- */
+h1 {
+    width: 80%;                             /* ancho del título */
+    margin: 38px auto 30px auto;            /* "auto" a los lados lo centra */
+    text-align: center;                     /* texto centrado */
+    font-size: 36px;
+    color: #ff0000;                         /* rojo */
+    background-color: #000000;              /* fondo negro */
+    border-top: 1px solid #00209e;          /* línea azul arriba */
+    border-bottom: 1px solid #00209e;       /* línea azul abajo */
+}
+
+/* ---------- Caja del menú ---------- */
+nav {
+    overflow: hidden;                       /* el alto se adapta al contenido (contiene los float) */
+    width: 97%;
+    margin: 0 auto;                         /* menú centrado */
+    font-size: 16px;
+    font-weight: bold;                      /* letra en negrita */
+    background-color: #d6d6d6;              /* fondo gris */
+    border: 1px solid #000000;              /* borde negro */
+}
+
+/* ---------- Lista del menú ---------- */
+nav ul {
+    list-style: none;                       /* menú horizontal: sin viñetas */
+    margin: 0 10px 0 10px;                  /* margen solo a los lados */
+    padding: 0;                             /* quita la sangría por defecto */
+}
+
+/* ---------- Cada elemento de la lista ---------- */
+nav ul li {
+    float: left;                            /* coloca las opciones en horizontal */
+    margin-left: 10px;                      /* separación entre opciones */
+}
+
+/* El enlace ocupa un bloque: así el fondo rojo llena todo el alto del menú */
+nav ul li a {
+    display: block;
+    padding: 10px;
+}
+
+/* ---------- Enlaces (RESPETAR ESTE ORDEN) ---------- */
+
+/* 1. Enlace sin visitar */
+a:link {
+    color: #000000;                         /* negro */
+    text-decoration: none;                  /* sin subrayado */
+}
+
+/* 2. Enlace ya visitado: mismo estilo que a:link */
+a:visited {
+    color: #000000;
+    text-decoration: none;
+}
+
+/* 3. Ratón por encima del enlace */
+a:hover {
+    color: #ffffff;                         /* letra blanca */
+    background-color: #ff0000;              /* fondo rojo */
+}
